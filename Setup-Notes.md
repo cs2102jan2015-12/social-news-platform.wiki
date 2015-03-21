@@ -2,6 +2,10 @@
 
 ## Initial configuration within Cloud9 (c9.io)
 
+1. **Configure** your Git:
+    1. `git config --global user.name "Your Name on Github"`
+    1. `git config --global user.email "Your Email on Github"`  
+
 1. **Clone the repository** to your `~/workspace` directory: `git clone https://github.com/cs2102jan2015-12/social-news-platform.git`.  
 
 1. **Copy** `./application/config/config.sample.php` to `./application/config/config.php`.  
