@@ -38,6 +38,20 @@
     - **`img/`**
     - **`js/`**
 
+## How the app works (briefly)
+
+Whenever we send a request to the server:
+
+1. **`./index.php` is hit first**. It loads the `config.php` file and starts up `Application` from `application.php`.  
+
+1. `./application/application.php` then **decides which Controller from `./controllers` to use**.  
+
+1. Controllers in `./controllers` extend the base Controller in `./application/controller.php`. Within each controller, there are **functions that define "routes"** depending on the URL.  
+
+1. `./views/_templates/header.php`, `./views/_templates/footer.php` and the respective routed `.php` file will be **loaded for the user**. This also means that every HTML page you view is divided into three parts: *header*, the main *body* as well as *footer*.  
+
+1. Certain actions will trigger *SQL queries*. The **queries are run** within the "route" functions of each Controller, before the HTML page is rendered.  
+
 ## Credits
 
 [TINY](https://github.com/panique/tiny) for the bare bones PHP application.
