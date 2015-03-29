@@ -48,9 +48,9 @@ Sample `testing()` code for print debugging:
         // Do what you need to do.
         $result = $this->model->doSomething();
 
-        // Prints out the result.
+        // Print out the result.
         echo $result;
 
-        // Terminates PHP, so that the output will be shown in the browser.
-        exit(); //
+        // Terminate PHP, so that the output will be shown in the browser.
+        exit();
     }
