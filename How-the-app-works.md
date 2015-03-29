@@ -24,7 +24,9 @@ Let us divide the last part of URL into three parts:
 - auth
 - login
 
-1. PHP runs index.php, which instantiates `application.php`. `application.php` then *checks the (last two parts of the) URL**. It figures out that the intended _path_ is `auth/`, then `auth/login`.
+In essence,
+
+1. PHP runs index.php, which instantiates `application.php`. `application.php` then **checks the (last two parts of the) URL**. It figures out that the intended _path_ is `auth/`, then `auth/login`.
 
 1. Because the first part of the _path_ is `auth`, `application.php` will **instantiate** `AuthController` from `controllers/auth.php`. (`auth` -> `AuthController`)
 
@@ -38,3 +40,17 @@ Let us divide the last part of URL into three parts:
 1. Create a function in `TestPostController` called `testing()`.
 
 1. Navigating to `index.php/testpost/testing` should invoke the function/route.
+
+Sample `testing()` code for print debugging:
+
+    public function testing() {
+
+        // Do what you need to do.
+        $result = $this->model->doSomething();
+
+        // Prints out the result.
+        echo $result;
+
+        // Terminates PHP, so that the output will be shown in the browser.
+        exit(); //
+    }
