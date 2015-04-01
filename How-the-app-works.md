@@ -49,7 +49,7 @@ Sample `testing()` code for print debugging:
         $result = $this->model->doSomething();
 
         // Print out the result.
-        echo $result;
+        echo var_dump($result);
 
         // Terminate PHP, so that the output will be shown in the browser.
         exit();
